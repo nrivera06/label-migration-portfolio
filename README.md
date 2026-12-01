@@ -34,3 +34,10 @@ A label contains more than a picture: text placement, individual glyph widths, b
 | Silent drops in evaluation | 0 |
 
 The original system depended on company infrastructure and is not included here.
+
+
+## Interactive walkthrough
+
+[Open the visual demo](https://nrivera06.github.io/label-migration-portfolio/demo.html) to try three fictional review scenarios in your browser. No installation or company account is needed.
+
+To run locally, download this repository as a ZIP, extract it, and open `demo.html` in any modern browser. The demo uses fictional data, does not process real labels, and does not contain the original system.
